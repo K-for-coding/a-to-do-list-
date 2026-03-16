@@ -1,0 +1,96 @@
+body {
+background-color: rgb(45, 48, 48);
+font-family: arial;
+color: white;
+}
+
+.contain{
+background-color: rgb(34, 34, 34);
+border-radius: 10px;
+text-align: center;
+width: 400px;
+padding: 10px;
+margin: 80px auto;
+}
+
+input {
+width: 70%;
+padding: 10px ;
+border-radius: 5px;
+background-color: rgb(36, 37, 37);
+border: rgb(47, 50, 50) 3px solid;
+caret-color: rgb(255, 255, 255);
+color: white;
+}
+
+button {
+background-color: rgb(80, 9, 151);
+padding: 10px;
+border: none;
+color: white;
+border-radius: 5px;
+transition: 0.2s;
+}
+
+button:hover{
+background-color: rgb(101, 17, 180);
+}
+
+input:focus{
+outline: none;
+}
+
+#mood{
+background-image: url("https://cdn3.vectorstock.com/i/1000x1000/85/42/sun-flat-icon-with-long-shadow-vector-6158542.jpg");
+width: 50px;
+height: 50px;
+background-size: cover;
+border-radius: 1000px;
+}
+
+ul{
+margin-left: -35px;
+width: 390px;
+list-style-type: none;
+}
+
+span{
+text-align: left;
+}
+
+li{
+align-items: center;
+display: flex;
+align-content: center;
+margin: 5px;
+background-color: rgb(48, 48, 48);
+padding-left: none;
+padding: 5px;
+border-radius: 10px;
+}
+
+.divv{
+display: flex;
+gap: 10px;
+margin-left:auto;
+padding: none;
+}
+
+.checkit{
+padding: 10px;
+ accent-color: rgb(110, 16, 198);
+}
+
+.completed{
+text-decoration: line-through;
+font-weight: 600;
+color: rgba(255, 255, 255, 0.641);
+}
+
+.erase{
+background-color: rgb(122, 16, 80);
+}
+
+.erase:hover{
+background-color: rgba(122, 16, 80, 0.493);
+}
